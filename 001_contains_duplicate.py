@@ -7,3 +7,7 @@ class Solution:
             seen.add(n)          # means n not seen->  not a duplicate  --> add n
         return False     
                                          
+
+# Problem: Contains Duplicate
+# Approach: set to track seen(duplicate) numbers --> hashing 
+# Time: O(n) | Space: O(n)
